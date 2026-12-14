@@ -12,6 +12,16 @@ From a high-level perspective, it seems logical to model each station with the f
 
 Initially, this project will prioritize materials based on necessity and will operate under the assumption that the infrastructure for gathering and processing these materials already exists.
 
+## The simulation
+
+The code is an early Python model (March 2024) of four stations: a habitat, a farming station, a water mining station and a waste facility. Each station holds a stockpile and the people or plants it hosts consume and produce resources each day (`entities/`, `stations/`, `models/`). Run it with plain Python 3, no packages needed:
+
+```
+python main.py
+```
+
+It prints each station's stockpile day by day for 35 days. Routes between stations are sketched in `main.py` but commented out.
+
 ## Standard Habitat
 
 We will start with constructing a standard habitat. Each person would have approximately 100 square meters on average where 20 square meters out of those would be private.
